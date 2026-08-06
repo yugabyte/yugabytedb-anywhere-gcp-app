@@ -1,0 +1,4 @@
+# Development-only dependencies for previewing and validating the docs.
+# Install with:  pip install --user --break-system-packages -r requirements-dev.txt
+markdown==3.10.3
+pygments==2.20.0
